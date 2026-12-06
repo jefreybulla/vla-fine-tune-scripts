@@ -1,0 +1,29 @@
+# Python environments
+robot-policy-training-env
+tf-env
+
+# Notebook temp files
+.ipynb_checkpoints
+
+# Windows and Mac metadata files
+*:Zone.Identifier
+.DS_Store
+
+# Secrets
+.env
+
+# Cache files
+.cache
+*.pyc
+
+# Model checkpoints and weights (use Hugging Face Hub or local paths)
+checkpoints/
+
+# LeRobot datasets (Hub downloads)
+datasets/
+
+# Debug outputs
+outputs/
+
+# Local
+local/
